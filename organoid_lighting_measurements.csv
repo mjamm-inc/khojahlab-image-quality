@@ -1,0 +1,26 @@
+index,filename,type,year,date,width,height,mean_gray,white_fraction,result,reasons
+0,NP_organoid_nolight_01.jpg,Organoids,2026,2026-12-04,1024,1024,109.90442276001724,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+1,NP_organoid_nolight_02.jpg,Organoids,2026,2026-12-04,1024,1024,102.30570343017258,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+2,NP_organoid_nolight_03.jpg,Organoids,2026,2026-12-04,1024,1024,86.1652539825388,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+3,NP_organoid_nolight_04.jpg,Organoids,2026,2026-12-04,1024,1024,86.53548123167765,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+4,NP_organoid_nolight_05.jpg,Organoids,2026,2026-12-04,1024,1024,93.4187846527062,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+5,NP_organoid_overhead_01.jpg,Organoids,2026,2026-12-04,1024,1024,144.3036911316154,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+6,NP_organoid_overhead_02.jpg,Organoids,2026,2026-12-04,1024,1024,144.57527140810288,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+7,NP_organoid_overhead_03.jpg,Organoids,2026,2026-12-04,1024,1024,144.165100952171,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+8,NP_organoid_overhead_04.jpg,Organoids,2026,2026-12-04,1024,1024,143.79968403626037,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+9,NP_organoid_overhead_05.jpg,Organoids,2026,2026-12-04,1024,1024,145.6281435394646,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+10,NP_organoid_Ring_01.jpg,Organoids,2026,2026-12-04,1024,1024,138.2119403533838,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+11,NP_organoid_Ring_02.jpg,Organoids,2026,2026-12-04,1024,1024,138.53900891111667,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+12,NP_organoid_Ring_03.jpg,Organoids,2026,2026-12-04,1024,1024,138.36138430785235,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+13,NP_organoid_Ring_04.jpg,Organoids,2026,2026-12-04,1024,1024,139.96020217892553,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+14,NP_organoid_Ring_05.jpg,Organoids,2026,2026-12-04,1024,1024,137.82772866819676,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+15,NP_organoid_drl_01.jpg,Organoids,2026,2026-12-04,1024,1024,145.8195136718477,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+16,NP_organoid_drl_02.jpg,Organoids,2026,2026-12-04,1024,1024,153.28380059813844,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+17,NP_organoid_drl_03.jpg,Organoids,2026,2026-12-04,1024,1024,147.4068385315017,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+18,NP_organoid_drl_04.jpg,Organoids,2026,2026-12-04,1024,1024,153.91985826109283,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+19,NP_organoid_drl_05.jpg,Organoids,2026,2026-12-04,1024,1024,150.18778637696732,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+20,NP_organoid_both_01.jpg,Organoids,2026,2026-12-04,1024,1024,138.611003601056,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+21,NP_organoid_both_02.jpg,Organoids,2026,2026-12-04,1024,1024,138.58457936098822,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+22,NP_organoid_both_03.jpg,Organoids,2026,2026-12-04,1024,1024,145.8828912048699,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+23,NP_organoid_both_04.jpg,Organoids,2026,2026-12-04,1024,1024,145.70033160408926,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
+24,NP_organoid_both_05.jpg,Organoids,2026,2026-12-04,1024,1024,142.43890690612585,0,REFERENCE_REQUIRED,No illumination flag; detail reference required
